@@ -16,5 +16,5 @@ I'm deeply interested in building systems that solve complex problems through th
 
 <p>
   <img src="https://skillicons.dev/icons?i=js,ts,python,php,mysql,postgres,mongodb,express,nestjs,django,laravel,react,nextjs" alt="Tech stack logos" />
-  <img src="https://filamentphp.com/downloads/logos/bright-ideas/logomark.svg" alt="Filament" height="48" />
+  <img src="https://filamentphp.com/favicon/favicon-96x96.png" alt="Filament" height="48" />
 </p>
