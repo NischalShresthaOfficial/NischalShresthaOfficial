@@ -12,8 +12,8 @@ I'm a software engineer with a strong focus on designing and architecting scalab
 
 I'm deeply interested in building systems that solve complex problems through thoughtful architecture and efficient design. My work centers on creating solutions that are not only technically sound but also meaningful in their real-world applications.
 
-## 🧰 Tech Stack
+## 🧰 Preferred Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,python,php,mysql,postgres,mongodb,nestjs,django,laravel,nextjs" alt="Tech stack logos" />
+  <img src="https://skillicons.dev/icons?i=js,ts,python,php,mysql,nestjs,django,laravel,nextjs" alt="Tech stack logos" />
 </p>
